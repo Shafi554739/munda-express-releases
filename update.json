@@ -1,7 +1,7 @@
 {
 "latestVersionName": "1.0.5",
 "latestVersionCode": 6,
-"updateMessage": "Munda Express v1.0.5: Shared Firebase Storage image sync & retryable image loading across all sections, updated launcher icon, and automatic in-app APK updater with signature verification.",
+"updateMessage": "Munda Express v1.0.5 is available.",
 "downloadUrl": "https://github.com/Shafi554739/munda-express-releases/releases/latest/download/Munda-Express-Latest.apk",
 "forceUpdate": false
 }
