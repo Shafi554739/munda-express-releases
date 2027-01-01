@@ -1,7 +1,7 @@
 {
-"latestVersionName": "1.0.9",
-"latestVersionCode": 10,
-"updateMessage": "MUNDA EXPRESS v1.0.9: 5-second Spin Wheel promo screen, floating Spin & Win button, 10 Delivered orders = 1 Spin, Easypaisa Personal withdrawal (min Rs. 500), Admin manual Paid/Trx ref tracking, and simplified checkout.",
-"downloadUrl": "https://github.com/Shafi554739/munda-express-releases/releases/latest/download/Munda-Express-Latest.apk",
-"forceUpdate": false
+  "latestVersionName": "1.1.0",
+  "latestVersionCode": 11,
+  "updateMessage": "MUNDA EXPRESS v1.1.0 - Official Update\n\nWhat's New:\n- Official ME logo added.\n- Spin Wheel promotional system removed.\n- Large Spin Wheel home banner removed.\n- 5-second promotional startup screen removed.\n- Easypaisa Merchant, NayaPay, UPaisa and Bank payment options removed.\n- Cash on Delivery retained.\n- Munda Wallet retained.\n- Leopards Courier removed.\n- MUNDA EXPRESS Standard Delivery retained.\n- Default product image removed; admin-uploaded images retained.\n- Existing core functionality preserved.",
+  "downloadUrl": "https://github.com/Shafi554739/munda-express-releases/releases/latest/download/Munda-Express-Latest.apk",
+  "forceUpdate": false
 }
